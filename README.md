@@ -30,6 +30,8 @@ cd StudyRoom
 java -version
 ```
 
+确认 `java -version` 显示 17，并将 `JAVA_HOME` 指向 JDK 17 的安装目录，让 Maven Wrapper 使用同一版本。
+
 当前源码将 `List<Occupy>` 转成 `Collection<? extends Serializable>`，这处类型转换在 JDK 17 下无法通过编译。请在本地副本中完成以下三处修改，补齐启动配置并修正编译错误。
 
 1. 在 [pom.xml](pom.xml) 的 `<dependencies>` 中，将原有的 `com.baomidou:mybatis-plus` 依赖替换为 Spring Boot 3 starter，再添加 MySQL 驱动。替换后的两项依赖如下。

@@ -30,6 +30,8 @@ cd StudyRoom
 java -version
 ```
 
+Confirm that `java -version` reports 17, and set `JAVA_HOME` to your JDK 17 installation so the Maven Wrapper uses that version.
+
 In the checked-in source, the occupancy lookup casts `List<Occupy>` to `Collection<? extends Serializable>`. That cast fails to compile on JDK 17. Make the following three changes in your local copy to configure the app and fix the compilation error.
 
 1. In the `<dependencies>` section of [pom.xml](pom.xml), replace the existing `com.baomidou:mybatis-plus` dependency with the Spring Boot 3 starter and add the MySQL driver.
